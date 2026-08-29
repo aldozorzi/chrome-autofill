@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Autofill</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Autofill</h1>
+  </header>
+
+  <form id="add-form" class="add-form">
+    <input id="add-key" type="text" placeholder="Label (e.g. Employee ID)" autocomplete="off" />
+    <input id="add-value" type="text" placeholder="Value (e.g. EMP-12345)" autocomplete="off" />
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+
+  <ul id="field-list" class="field-list"></ul>
+  <p id="empty-state" class="empty-state" hidden>No fields yet — add your first field above.</p>
+
+  <script src="storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
